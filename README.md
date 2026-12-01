@@ -2,7 +2,7 @@
 
 This repository provides the Python verification script accompanying the manuscript:
 
-**Algebraic Rigidity, Self-Adjoint Realizations, and Exact Bound-State Spectra of a Quasi-Exactly Solvable Klein–Gordon Equation in Composite Defect Geometry**
+**Quasi-exactly solvable Klein--Gordon family with energy-dependent couplings in a cosmic-string and global-monopole background**
 
 **Author:** Mabrouk Bragdi
 
